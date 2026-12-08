@@ -1,0 +1,31 @@
+name: ellipticpp-graph-mining
+channels:
+  - conda-forge
+  - pytorch
+dependencies:
+  - python=3.12
+  - openjdk=21
+  - pip
+  - numpy>=2.0
+  - pandas>=2.2
+  - pyarrow>=18.0
+  - scipy>=1.14
+  - scikit-learn>=1.5
+  - python-igraph>=0.11
+  - leidenalg>=0.10
+  - networkx>=3.3
+  - matplotlib>=3.9
+  - seaborn>=0.13
+  - plotly>=5.24
+  - jupyter>=1.1
+  - ipykernel>=6.29
+  - nbformat>=5.10
+  - nbclient>=0.10
+  - tqdm>=4.66
+  - requests>=2.32
+  - pip:
+      - pyspark==3.5.4
+      - torch>=2.4.0
+      - markdown>=3.7
+      - python-pptx>=1.0.0
+      - weasyprint>=63.0

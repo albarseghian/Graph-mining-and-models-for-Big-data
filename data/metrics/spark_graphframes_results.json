@@ -1,0 +1,566 @@
+{
+  "hetero_construction": {
+    "vertices": 1026711,
+    "edges": 4332940,
+    "load_and_degree_sec": 22.474,
+    "degree_profile_by_type_and_label": [
+      {
+        "node_type": "Transaction",
+        "label": 1,
+        "count": 4545,
+        "avg_in_deg": 4.0198,
+        "avg_out_deg": 2.0944,
+        "max_total_deg": 603,
+        "avg_btc_volume": 1.1474
+      },
+      {
+        "node_type": "Transaction",
+        "label": 2,
+        "count": 42019,
+        "avg_in_deg": 6.6325,
+        "avg_out_deg": 7.2776,
+        "max_total_deg": 13397,
+        "avg_btc_volume": 20.986
+      },
+      {
+        "node_type": "Transaction",
+        "label": 3,
+        "count": 157205,
+        "avg_in_deg": 2.6367,
+        "avg_out_deg": 4.81,
+        "max_total_deg": 2605,
+        "avg_btc_volume": 29.8958
+      },
+      {
+        "node_type": "Wallet",
+        "label": 1,
+        "count": 14266,
+        "avg_in_deg": 3.4799,
+        "avg_out_deg": 2.186,
+        "max_total_deg": 2014,
+        "avg_btc_volume": 0.4821
+      },
+      {
+        "node_type": "Wallet",
+        "label": 2,
+        "count": 251088,
+        "avg_in_deg": 6.334,
+        "avg_out_deg": 5.6315,
+        "max_total_deg": 23008,
+        "avg_btc_volume": 2.4142
+      },
+      {
+        "node_type": "Wallet",
+        "label": 3,
+        "count": 557588,
+        "avg_in_deg": 3.5536,
+        "avg_out_deg": 3.2574,
+        "max_total_deg": 8885,
+        "avg_btc_volume": 14.8794
+      }
+    ]
+  },
+  "distributed_pagerank": {
+    "runtime_sec": 35.051,
+    "summary_by_type_and_label": [
+      {
+        "node_type": "Transaction",
+        "label": 1,
+        "n": 4545,
+        "mean_pagerank": 1.407973,
+        "median_pagerank": 0.829848,
+        "p99_pagerank": 4.82038,
+        "max_pagerank": 145.4215
+      },
+      {
+        "node_type": "Transaction",
+        "label": 2,
+        "n": 42019,
+        "mean_pagerank": 1.927818,
+        "median_pagerank": 0.87649,
+        "p99_pagerank": 22.145957,
+        "max_pagerank": 247.1294
+      },
+      {
+        "node_type": "Transaction",
+        "label": 3,
+        "n": 157205,
+        "mean_pagerank": 1.11414,
+        "median_pagerank": 0.856785,
+        "p99_pagerank": 5.030482,
+        "max_pagerank": 884.0661
+      },
+      {
+        "node_type": "Wallet",
+        "label": 1,
+        "n": 14266,
+        "mean_pagerank": 1.275722,
+        "median_pagerank": 0.56841,
+        "p99_pagerank": 8.333473,
+        "max_pagerank": 1138.6541
+      },
+      {
+        "node_type": "Wallet",
+        "label": 2,
+        "n": 251088,
+        "mean_pagerank": 0.916233,
+        "median_pagerank": 0.475211,
+        "p99_pagerank": 5.980518,
+        "max_pagerank": 3171.8709
+      },
+      {
+        "node_type": "Wallet",
+        "label": 3,
+        "n": 557588,
+        "mean_pagerank": 0.925242,
+        "median_pagerank": 0.564025,
+        "p99_pagerank": 4.151392,
+        "max_pagerank": 1466.0136
+      }
+    ],
+    "top_15_illicit_hubs": [
+      {
+        "id": 2141777865404654629,
+        "node_id": "addr_1FvtWwP3ePJDeR6K7ZePGujUuusUTds8Vy",
+        "node_type": "Wallet",
+        "label": 1,
+        "btc_volume": 25.370847702026367,
+        "pagerank": 1138.6540625761409,
+        "inDegree": 2011,
+        "outDegree": 3
+      },
+      {
+        "id": 166025632337333563,
+        "node_id": "addr_3D1gN3jhtppKxzDFJNd9LuzFzpj9Gue8cY",
+        "node_type": "Wallet",
+        "label": 1,
+        "btc_volume": 4.715920448303223,
+        "pagerank": 242.58413272796793,
+        "inDegree": 462,
+        "outDegree": 0
+      },
+      {
+        "id": 2652088777351809714,
+        "node_id": "addr_3JUgPFWr3kMLrm1cauMcgcEMm6RZtLWnnM",
+        "node_type": "Wallet",
+        "label": 1,
+        "btc_volume": 6.3068928718566895,
+        "pagerank": 232.7907438868024,
+        "inDegree": 501,
+        "outDegree": 0
+      },
+      {
+        "id": 2704463659676343854,
+        "node_id": "addr_38ussYSBjiwc6or1C2Ge6ywfMvAu1Luzpw",
+        "node_type": "Wallet",
+        "label": 1,
+        "btc_volume": 2.1649057865142822,
+        "pagerank": 231.1711305838469,
+        "inDegree": 307,
+        "outDegree": 0
+      },
+      {
+        "id": 592951539296382767,
+        "node_id": "addr_3KNhjViXZm1pdc6nrUpyWTBThbYMUkpDbR",
+        "node_type": "Wallet",
+        "label": 1,
+        "btc_volume": 4.518202781677246,
+        "pagerank": 207.56270888341442,
+        "inDegree": 334,
+        "outDegree": 0
+      },
+      {
+        "id": 3832037442611607729,
+        "node_id": "addr_39nz1urm6Vbkhzdu6FYedBys1Wzc3JFWbE",
+        "node_type": "Wallet",
+        "label": 1,
+        "btc_volume": 2.054115056991577,
+        "pagerank": 205.25733940477863,
+        "inDegree": 498,
+        "outDegree": 0
+      },
+      {
+        "id": 2685683682054152563,
+        "node_id": "addr_3L3dBQg9V9gbzYQVuZNYxhpx41j1BZX13w",
+        "node_type": "Wallet",
+        "label": 1,
+        "btc_volume": 1.2756651639938354,
+        "pagerank": 191.80810304020596,
+        "inDegree": 299,
+        "outDegree": 0
+      },
+      {
+        "id": 713671360992672096,
+        "node_id": "addr_3PHYpooPiHAjW1KCJkYUseeAKNLkYsLUZv",
+        "node_type": "Wallet",
+        "label": 1,
+        "btc_volume": 5.205132961273193,
+        "pagerank": 182.17057904241113,
+        "inDegree": 294,
+        "outDegree": 0
+      },
+      {
+        "id": 4252268070046214102,
+        "node_id": "addr_397RUbx4FmrAgAZgfTvk92bZShDmwihGzZ",
+        "node_type": "Wallet",
+        "label": 1,
+        "btc_volume": 2.353961706161499,
+        "pagerank": 158.44983688999923,
+        "inDegree": 248,
+        "outDegree": 0
+      },
+      {
+        "id": 3346672638492226892,
+        "node_id": "tx_355110272",
+        "node_type": "Transaction",
+        "label": 1,
+        "btc_volume": 2.1649057865142822,
+        "pagerank": 145.42146508478135,
+        "inDegree": 459,
+        "outDegree": 1
+      },
+      {
+        "id": 2212439117220409629,
+        "node_id": "tx_372745794",
+        "node_type": "Transaction",
+        "label": 1,
+        "btc_volume": 4.715920448303223,
+        "pagerank": 143.7161938478948,
+        "inDegree": 600,
+        "outDegree": 1
+      },
+      {
+        "id": 3767747192992176611,
+        "node_id": "tx_269905671",
+        "node_type": "Transaction",
+        "label": 1,
+        "btc_volume": 6.3068928718566895,
+        "pagerank": 133.26876143362173,
+        "inDegree": 602,
+        "outDegree": 1
+      },
+      {
+        "id": 291783358824322751,
+        "node_id": "tx_269905668",
+        "node_type": "Transaction",
+        "label": 1,
+        "btc_volume": 4.518202781677246,
+        "pagerank": 129.08367061767242,
+        "inDegree": 506,
+        "outDegree": 1
+      },
+      {
+        "id": 1270397555775385756,
+        "node_id": "tx_30179316",
+        "node_type": "Transaction",
+        "label": 1,
+        "btc_volume": 1.2756651639938354,
+        "pagerank": 120.40683628029997,
+        "inDegree": 475,
+        "outDegree": 1
+      },
+      {
+        "id": 4370747703497052160,
+        "node_id": "addr_39sfuA8pY4UfybgEZi7uvA13jkGzZpsg5K",
+        "node_type": "Wallet",
+        "label": 1,
+        "btc_volume": 27.475833892822266,
+        "pagerank": 117.84805640619821,
+        "inDegree": 497,
+        "outDegree": 819
+      }
+    ],
+    "top_15_overall_hubs": [
+      {
+        "id": 23897071234600536,
+        "node_id": "addr_1FAv42GaDuQixSzEzSbx6aP1Kf4WVWpQUY",
+        "node_type": "Wallet",
+        "label": 2,
+        "btc_volume": 1872.5899658203125,
+        "pagerank": 3171.870873574382,
+        "inDegree": 4211,
+        "outDegree": 981
+      },
+      {
+        "id": 3737274708497370399,
+        "node_id": "addr_13vHWR3iLsHeYwT42RnuKYNBoVPrKKZgRv",
+        "node_type": "Wallet",
+        "label": 2,
+        "btc_volume": 3997.1962890625,
+        "pagerank": 1841.0935981669438,
+        "inDegree": 3669,
+        "outDegree": 2823
+      },
+      {
+        "id": 399140536766220468,
+        "node_id": "addr_12cgpFdJViXbwHbhrA3TuW1EGnL25Zqc3P",
+        "node_type": "Wallet",
+        "label": 2,
+        "btc_volume": 25805.9765625,
+        "pagerank": 1742.582525147174,
+        "inDegree": 3816,
+        "outDegree": 1753
+      },
+      {
+        "id": 1225973867664130294,
+        "node_id": "addr_3QuHejbAAbeRoTkH5wBwGzMipf4R3zpQga",
+        "node_type": "Wallet",
+        "label": 3,
+        "btc_volume": 113.52774047851562,
+        "pagerank": 1466.013636028948,
+        "inDegree": 5035,
+        "outDegree": 0
+      },
+      {
+        "id": 2141777865404654629,
+        "node_id": "addr_1FvtWwP3ePJDeR6K7ZePGujUuusUTds8Vy",
+        "node_type": "Wallet",
+        "label": 1,
+        "btc_volume": 25.370847702026367,
+        "pagerank": 1138.6540625761409,
+        "inDegree": 2011,
+        "outDegree": 3
+      },
+      {
+        "id": 401977651814983287,
+        "node_id": "addr_3Kfke8cAB7fbxnBmpSyWtK6tWMFFt1frzs",
+        "node_type": "Wallet",
+        "label": 3,
+        "btc_volume": 198.8679962158203,
+        "pagerank": 1018.9165850333235,
+        "inDegree": 1881,
+        "outDegree": 0
+      },
+      {
+        "id": 1767231493210003835,
+        "node_id": "tx_179084283",
+        "node_type": "Transaction",
+        "label": 3,
+        "btc_volume": 91.02044677734375,
+        "pagerank": 884.0660959338951,
+        "inDegree": 188,
+        "outDegree": 2
+      },
+      {
+        "id": 3437306317225110884,
+        "node_id": "addr_17Akhagbr3iz9jZQDPgNmr1kkRW3NNf8EW",
+        "node_type": "Wallet",
+        "label": 3,
+        "btc_volume": 4260.0,
+        "pagerank": 854.6344438739453,
+        "inDegree": 3607,
+        "outDegree": 144
+      },
+      {
+        "id": 1101620700955403566,
+        "node_id": "addr_3KxL1s5SJjLXd82uhTZgg3EZdGPSUzt7tA",
+        "node_type": "Wallet",
+        "label": 3,
+        "btc_volume": 1.0204482078552246,
+        "pagerank": 789.684320612965,
+        "inDegree": 98,
+        "outDegree": 0
+      },
+      {
+        "id": 2265338842713728753,
+        "node_id": "addr_3LjVb2kHrYZkRWxKVXXrhzdgKu4yBt1CHH",
+        "node_type": "Wallet",
+        "label": 3,
+        "btc_volume": 90.0,
+        "pagerank": 789.684320612965,
+        "inDegree": 98,
+        "outDegree": 0
+      },
+      {
+        "id": 2591507963222182085,
+        "node_id": "addr_18Ah32Tg9ojqGoXLmZ3bX7hjHGMTHbijjA",
+        "node_type": "Wallet",
+        "label": 3,
+        "btc_volume": 1601.0799560546875,
+        "pagerank": 763.5976254315303,
+        "inDegree": 1110,
+        "outDegree": 283
+      },
+      {
+        "id": 318012122746819652,
+        "node_id": "addr_1Y2sKhUZvsP2EANpKra3FaFZufHq5VEwT",
+        "node_type": "Wallet",
+        "label": 2,
+        "btc_volume": 6239.599609375,
+        "pagerank": 673.3156747272258,
+        "inDegree": 3011,
+        "outDegree": 243
+      },
+      {
+        "id": 480410073285529845,
+        "node_id": "addr_1KjnLgQDf2X4YPVFSAYFVCXDuuM6yfymYv",
+        "node_type": "Wallet",
+        "label": 3,
+        "btc_volume": 4653.0,
+        "pagerank": 653.5768262640629,
+        "inDegree": 2395,
+        "outDegree": 134
+      },
+      {
+        "id": 1543439179514666909,
+        "node_id": "addr_1Vt1x5KDXfEewCsxsT1HYRwQthdNREY8a",
+        "node_type": "Wallet",
+        "label": 3,
+        "btc_volume": 360.8999938964844,
+        "pagerank": 636.895523378176,
+        "inDegree": 1952,
+        "outDegree": 43
+      },
+      {
+        "id": 3870025685426510455,
+        "node_id": "addr_3Fp5ejYY8FsJ6Y3kb377VRjJunTeUVYsuq",
+        "node_type": "Wallet",
+        "label": 2,
+        "btc_volume": 71.72407531738281,
+        "pagerank": 564.8610634694533,
+        "inDegree": 1702,
+        "outDegree": 20
+      }
+    ]
+  },
+  "tx_graphframes_analytics": {
+    "motif_and_triangle_sec": 59.159,
+    "peeling_chain_2hop_motifs": {
+      "total": 42034,
+      "illicit_involved": 366,
+      "pure_licit": 4690
+    },
+    "smurfing_fan_in_consolidators_by_label": [
+      {
+        "label": 1,
+        "count": 28
+      },
+      {
+        "label": 2,
+        "count": 1254
+      },
+      {
+        "label": 3,
+        "count": 431
+      }
+    ],
+    "triangle_count_by_label": [
+      {
+        "label": 1,
+        "triangle_participations": 284,
+        "avg_triangles_per_node": 0.06249,
+        "max_triangles": 55
+      },
+      {
+        "label": 2,
+        "triangle_participations": 4472,
+        "avg_triangles_per_node": 0.10643,
+        "max_triangles": 74
+      },
+      {
+        "label": 3,
+        "triangle_participations": 21113,
+        "avg_triangles_per_node": 0.1343,
+        "max_triangles": 68
+      }
+    ],
+    "distributed_lpa": {
+      "runtime_sec": 8.671,
+      "num_communities": 51115,
+      "top_10_communities": [
+        {
+          "lpa_community": 4179527204326199105,
+          "size": 397,
+          "illicit_count": 0,
+          "licit_count": 26
+        },
+        {
+          "lpa_community": 3873079697466326904,
+          "size": 317,
+          "illicit_count": 0,
+          "licit_count": 212
+        },
+        {
+          "lpa_community": 3098085989176862973,
+          "size": 301,
+          "illicit_count": 0,
+          "licit_count": 16
+        },
+        {
+          "lpa_community": 3235003266532109410,
+          "size": 300,
+          "illicit_count": 0,
+          "licit_count": 52
+        },
+        {
+          "lpa_community": 4289761223821961664,
+          "size": 246,
+          "illicit_count": 0,
+          "licit_count": 55
+        },
+        {
+          "lpa_community": 1176158896821754447,
+          "size": 222,
+          "illicit_count": 0,
+          "licit_count": 7
+        },
+        {
+          "lpa_community": 238435242626831233,
+          "size": 212,
+          "illicit_count": 3,
+          "licit_count": 127
+        },
+        {
+          "lpa_community": 3664836410081584013,
+          "size": 195,
+          "illicit_count": 0,
+          "licit_count": 30
+        },
+        {
+          "lpa_community": 3971536733864344596,
+          "size": 193,
+          "illicit_count": 3,
+          "licit_count": 9
+        },
+        {
+          "lpa_community": 83301915719184431,
+          "size": 192,
+          "illicit_count": 2,
+          "licit_count": 50
+        }
+      ]
+    },
+    "distributed_connected_components": {
+      "runtime_sec": 41.103,
+      "num_wcc": 49
+    }
+  },
+  "bipartite_feature_fusion": {
+    "runtime_sec": 10.537,
+    "num_transactions_enriched": 203769,
+    "num_engineered_graph_features": 20,
+    "feature_names": [
+      "het_tx_pagerank",
+      "het_tx_in_deg",
+      "het_tx_out_deg",
+      "tx_triangles",
+      "in_w_pagerank_mean",
+      "in_w_pagerank_max",
+      "in_w_indeg_mean",
+      "in_w_outdeg_mean",
+      "in_w_lifetime_mean",
+      "in_w_totaltxs_mean",
+      "in_w_feeshare_mean",
+      "in_w_repeat_partners_mean",
+      "out_w_pagerank_mean",
+      "out_w_pagerank_max",
+      "out_w_indeg_mean",
+      "out_w_outdeg_mean",
+      "out_w_lifetime_mean",
+      "out_w_totaltxs_mean",
+      "out_w_feeshare_mean",
+      "out_w_repeat_partners_mean"
+    ]
+  },
+  "total_pipeline_sec": 131.706
+}

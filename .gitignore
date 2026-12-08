@@ -1,0 +1,33 @@
+# Python virtual environments & bytecode
+.venv/
+venv/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# Large raw & intermediate data lakes (reproduced automatically via `python run_pipeline.py`)
+data/raw/*.csv
+data/raw/*.part
+data/processed/*.parquet
+data/processed/_tmp_*
+data/spark_checkpoints/
+
+# Keep directory skeletons & verified quantitative JSON metrics in Git
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/metrics/*.json
+
+# Spark / JVM local artifacts
+metastore_db/
+spark-warehouse/
+derby.log
+.ivy2/
+
+# OS / IDE / LibreOffice scratch metadata
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.odg

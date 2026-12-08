@@ -1,0 +1,106 @@
+{
+  "tables": {
+    "tx_nodes": {
+      "raw_rows": 203769,
+      "unique_nodes": 203769,
+      "duplicate_ids_removed": 0,
+      "num_features": 182,
+      "time_step_range": [
+        1,
+        49
+      ],
+      "rows_with_missing_values": 965,
+      "total_missing_cells": 16405,
+      "top_missing_columns": {
+        "in_txs_degree": 965,
+        "out_txs_degree": 965,
+        "total_BTC": 965,
+        "fees": 965,
+        "size": 965,
+        "num_input_addresses": 965,
+        "num_output_addresses": 965,
+        "in_BTC_min": 965,
+        "in_BTC_max": 965,
+        "in_BTC_mean": 965
+      },
+      "class_distribution": {
+        "Illicit": 4545,
+        "Licit": 42019,
+        "Unknown": 157205
+      },
+      "split_distribution": {
+        "train": 136265,
+        "test": 46647,
+        "val": 20857
+      },
+      "btc_volume_summary": {
+        "mean_btc": 27.417268753051758,
+        "median_btc": 0.619605541229248,
+        "p95_btc": 130.01749877929686,
+        "max_btc": 11391.85546875
+      }
+    },
+    "wallet_nodes": {
+      "raw_temporal_rows": 1268260,
+      "unique_nodes": 822942,
+      "multi_timestep_addresses": 273268,
+      "num_features": 55,
+      "time_step_range": [
+        1,
+        49
+      ],
+      "rows_with_missing_values": 0,
+      "total_missing_cells": 0,
+      "top_missing_columns": {},
+      "class_distribution": {
+        "Illicit": 14266,
+        "Licit": 251088,
+        "Unknown": 557588
+      },
+      "split_distribution": {
+        "train": 530840,
+        "test": 202107,
+        "val": 89995
+      },
+      "btc_transacted_summary": {
+        "mean_btc": 10.8265380859375,
+        "median_btc": 0.02449999935925007,
+        "p95_btc": 10.360371112823469,
+        "max_btc": 32412.30078125
+      }
+    },
+    "tx_edges": {
+      "raw_edges": 234355,
+      "unique_valid_edges": 234355,
+      "duplicate_multi_edges": 0,
+      "dangling_edges_filtered": 0,
+      "self_loops": 0,
+      "cross_timestep_edges": 0
+    },
+    "addr_edges": {
+      "raw_edges": 2868964,
+      "unique_weighted_edges": 2784344,
+      "multi_transfer_occurrences_collapsed": 84620,
+      "dangling_edges_filtered": 0,
+      "utxo_change_self_loops": 8707,
+      "max_edge_multiplicity": 1453
+    },
+    "bipartite_addr_tx": {
+      "raw_edges": 477117,
+      "unique_valid_edges": 477117,
+      "dangling_filtered": 0
+    },
+    "bipartite_tx_addr": {
+      "raw_edges": 837124,
+      "unique_valid_edges": 837124,
+      "dangling_filtered": 0
+    }
+  },
+  "referential_integrity": {},
+  "summary": {
+    "total_hetero_vertices": 1026711,
+    "total_hetero_unique_edges": 4332940,
+    "total_raw_edges_ingested": 4417560,
+    "preprocessing_time_sec": 47.266
+  }
+}

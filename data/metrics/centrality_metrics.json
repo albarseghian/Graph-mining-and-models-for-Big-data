@@ -1,0 +1,762 @@
+{
+  "transaction_graph": {
+    "runtimes_sec": {
+      "pagerank_sec": 0.138,
+      "hits_sec": 1.585,
+      "kcore_clustering_sec": 0.127,
+      "betweenness_harmonic_sec": 0.192
+    },
+    "metric_comparisons": {
+      "in_degree": {
+        "by_class": {
+          "Illicit": {
+            "mean": 1.269967,
+            "median": 1.0,
+            "p90": 1.0,
+            "p99": 4.0,
+            "max": 177.0
+          },
+          "Licit": {
+            "mean": 1.909398,
+            "median": 1.0,
+            "p90": 3.0,
+            "p99": 26.0,
+            "max": 284.0
+          },
+          "Unknown": {
+            "mean": 0.943685,
+            "median": 1.0,
+            "p90": 1.0,
+            "p99": 5.0,
+            "max": 212.0
+          }
+        },
+        "mann_whitney_illicit_vs_licit": {
+          "u_statistic": 90293567.5,
+          "p_value": 5.5524e-11,
+          "rank_biserial_effect": 0.0544
+        }
+      },
+      "out_degree": {
+        "by_class": {
+          "Illicit": {
+            "mean": 0.741694,
+            "median": 1.0,
+            "p90": 1.0,
+            "p99": 2.0,
+            "max": 3.0
+          },
+          "Licit": {
+            "mean": 1.185821,
+            "median": 1.0,
+            "p90": 2.0,
+            "p99": 7.0,
+            "max": 472.0
+          },
+          "Unknown": {
+            "mean": 1.152362,
+            "median": 1.0,
+            "p90": 2.0,
+            "p99": 5.0,
+            "max": 122.0
+          }
+        },
+        "mann_whitney_illicit_vs_licit": {
+          "u_statistic": 77335837.5,
+          "p_value": 1.4417e-118,
+          "rank_biserial_effect": 0.1901
+        }
+      },
+      "pagerank_unweighted": {
+        "by_class": {
+          "Illicit": {
+            "mean": 4e-06,
+            "median": 2e-06,
+            "p90": 6e-06,
+            "p99": 1.6e-05,
+            "max": 0.000288
+          },
+          "Licit": {
+            "mean": 6e-06,
+            "median": 2e-06,
+            "p90": 9e-06,
+            "p99": 6.1e-05,
+            "max": 0.000471
+          },
+          "Unknown": {
+            "mean": 5e-06,
+            "median": 3e-06,
+            "p90": 1e-05,
+            "p99": 2.1e-05,
+            "max": 0.000474
+          }
+        },
+        "mann_whitney_illicit_vs_licit": {
+          "u_statistic": 96485100.0,
+          "p_value": 0.23851,
+          "rank_biserial_effect": -0.0104
+        }
+      },
+      "pagerank_btc_weighted": {
+        "by_class": {
+          "Illicit": {
+            "mean": 4e-06,
+            "median": 2e-06,
+            "p90": 6e-06,
+            "p99": 1.6e-05,
+            "max": 0.000288
+          },
+          "Licit": {
+            "mean": 6e-06,
+            "median": 2e-06,
+            "p90": 9e-06,
+            "p99": 6.1e-05,
+            "max": 0.000471
+          },
+          "Unknown": {
+            "mean": 5e-06,
+            "median": 3e-06,
+            "p90": 1e-05,
+            "p99": 2.1e-05,
+            "max": 0.000474
+          }
+        },
+        "mann_whitney_illicit_vs_licit": {
+          "u_statistic": 96485100.0,
+          "p_value": 0.23851,
+          "rank_biserial_effect": -0.0104
+        }
+      },
+      "hits_hub": {
+        "by_class": {
+          "Illicit": {
+            "mean": 0.0,
+            "median": 0.0,
+            "p90": 0.0,
+            "p99": 0.0,
+            "max": 1.1e-05
+          },
+          "Licit": {
+            "mean": 3.3e-05,
+            "median": 0.0,
+            "p90": 0.0,
+            "p99": 0.0,
+            "max": 1.0
+          },
+          "Unknown": {
+            "mean": 5e-06,
+            "median": 0.0,
+            "p90": 0.0,
+            "p99": 0.0,
+            "max": 0.040834
+          }
+        },
+        "mann_whitney_illicit_vs_licit": {
+          "u_statistic": 94680255.0,
+          "p_value": 1.3127e-08,
+          "rank_biserial_effect": 0.0085
+        }
+      },
+      "hits_authority": {
+        "by_class": {
+          "Illicit": {
+            "mean": 4e-06,
+            "median": 0.0,
+            "p90": 0.0,
+            "p99": 0.0,
+            "max": 0.001804
+          },
+          "Licit": {
+            "mean": 0.00866,
+            "median": 0.0,
+            "p90": 0.0,
+            "p99": 0.795189,
+            "max": 0.851309
+          },
+          "Unknown": {
+            "mean": 0.000111,
+            "median": 0.0,
+            "p90": 0.0,
+            "p99": 0.0,
+            "max": 1.0
+          }
+        },
+        "mann_whitney_illicit_vs_licit": {
+          "u_statistic": 87919298.0,
+          "p_value": 3.6221e-19,
+          "rank_biserial_effect": 0.0793
+        }
+      },
+      "k_core": {
+        "by_class": {
+          "Illicit": {
+            "mean": 1.187019,
+            "median": 1.0,
+            "p90": 2.0,
+            "p99": 2.0,
+            "max": 3.0
+          },
+          "Licit": {
+            "mean": 1.406364,
+            "median": 1.0,
+            "p90": 2.0,
+            "p99": 4.0,
+            "max": 9.0
+          },
+          "Unknown": {
+            "mean": 1.372781,
+            "median": 1.0,
+            "p90": 2.0,
+            "p99": 3.0,
+            "max": 9.0
+          }
+        },
+        "mann_whitney_illicit_vs_licit": {
+          "u_statistic": 78992918.5,
+          "p_value": 1.3357e-119,
+          "rank_biserial_effect": 0.1727
+        }
+      },
+      "local_clustering": {
+        "by_class": {
+          "Illicit": {
+            "mean": 0.000356,
+            "median": 0.0,
+            "p90": 0.0,
+            "p99": 0.0,
+            "max": 1.0
+          },
+          "Licit": {
+            "mean": 0.00832,
+            "median": 0.0,
+            "p90": 0.0,
+            "p99": 0.333333,
+            "max": 1.0
+          },
+          "Unknown": {
+            "mean": 0.015604,
+            "median": 0.0,
+            "p90": 0.0,
+            "p99": 0.666667,
+            "max": 1.0
+          }
+        },
+        "mann_whitney_illicit_vs_licit": {
+          "u_statistic": 92208402.0,
+          "p_value": 1.1032e-31,
+          "rank_biserial_effect": 0.0343
+        }
+      },
+      "betweenness_cutoff4": {
+        "by_class": {
+          "Illicit": {
+            "mean": 1.6641,
+            "median": 0.0,
+            "p90": 6.0,
+            "p99": 12.0,
+            "max": 131.5
+          },
+          "Licit": {
+            "mean": 9.247035,
+            "median": 0.0,
+            "p90": 11.0,
+            "p99": 118.136665,
+            "max": 6005.0
+          },
+          "Unknown": {
+            "mean": 5.373115,
+            "median": 3.0,
+            "p90": 10.0,
+            "p99": 41.0,
+            "max": 8526.583008
+          }
+        },
+        "mann_whitney_illicit_vs_licit": {
+          "u_statistic": 87050064.5,
+          "p_value": 7.9345e-28,
+          "rank_biserial_effect": 0.0884
+        }
+      },
+      "harmonic_closeness_cutoff4": {
+        "by_class": {
+          "Illicit": {
+            "mean": 6e-06,
+            "median": 5e-06,
+            "p90": 1.2e-05,
+            "p99": 2.3e-05,
+            "max": 9.4e-05
+          },
+          "Licit": {
+            "mean": 1.1e-05,
+            "median": 7e-06,
+            "p90": 2.2e-05,
+            "p99": 8.7e-05,
+            "max": 0.002988
+          },
+          "Unknown": {
+            "mean": 1.2e-05,
+            "median": 1e-05,
+            "p90": 2e-05,
+            "p99": 7.5e-05,
+            "max": 0.000968
+          }
+        },
+        "mann_whitney_illicit_vs_licit": {
+          "u_statistic": 71007060.0,
+          "p_value": 2.7771e-182,
+          "rank_biserial_effect": 0.2564
+        }
+      }
+    },
+    "spearman_correlation": {
+      "in_degree": {
+        "in_degree": 1.0,
+        "out_degree": -0.2421,
+        "pagerank_btc_weighted": 0.7827,
+        "hits_authority": 0.8028,
+        "k_core": 0.3316,
+        "betweenness_cutoff4": 0.5711,
+        "harmonic_closeness_cutoff4": -0.1871,
+        "total_BTC": 0.1036
+      },
+      "out_degree": {
+        "in_degree": -0.2421,
+        "out_degree": 1.0,
+        "pagerank_btc_weighted": -0.1528,
+        "hits_authority": -0.2627,
+        "k_core": 0.3789,
+        "betweenness_cutoff4": 0.4316,
+        "harmonic_closeness_cutoff4": 0.8097,
+        "total_BTC": 0.2527
+      },
+      "pagerank_btc_weighted": {
+        "in_degree": 0.7827,
+        "out_degree": -0.1528,
+        "pagerank_btc_weighted": 1.0,
+        "hits_authority": 0.4229,
+        "k_core": 0.2808,
+        "betweenness_cutoff4": 0.6516,
+        "harmonic_closeness_cutoff4": -0.0399,
+        "total_BTC": 0.2605
+      },
+      "hits_authority": {
+        "in_degree": 0.8028,
+        "out_degree": -0.2627,
+        "pagerank_btc_weighted": 0.4229,
+        "hits_authority": 1.0,
+        "k_core": 0.2928,
+        "betweenness_cutoff4": 0.3726,
+        "harmonic_closeness_cutoff4": -0.2401,
+        "total_BTC": 0.0096
+      },
+      "k_core": {
+        "in_degree": 0.3316,
+        "out_degree": 0.3789,
+        "pagerank_btc_weighted": 0.2808,
+        "hits_authority": 0.2928,
+        "k_core": 1.0,
+        "betweenness_cutoff4": 0.4904,
+        "harmonic_closeness_cutoff4": 0.409,
+        "total_BTC": 0.212
+      },
+      "betweenness_cutoff4": {
+        "in_degree": 0.5711,
+        "out_degree": 0.4316,
+        "pagerank_btc_weighted": 0.6516,
+        "hits_authority": 0.3726,
+        "k_core": 0.4904,
+        "betweenness_cutoff4": 1.0,
+        "harmonic_closeness_cutoff4": 0.5054,
+        "total_BTC": 0.3549
+      },
+      "harmonic_closeness_cutoff4": {
+        "in_degree": -0.1871,
+        "out_degree": 0.8097,
+        "pagerank_btc_weighted": -0.0399,
+        "hits_authority": -0.2401,
+        "k_core": 0.409,
+        "betweenness_cutoff4": 0.5054,
+        "harmonic_closeness_cutoff4": 1.0,
+        "total_BTC": 0.3529
+      },
+      "total_BTC": {
+        "in_degree": 0.1036,
+        "out_degree": 0.2527,
+        "pagerank_btc_weighted": 0.2605,
+        "hits_authority": 0.0096,
+        "k_core": 0.212,
+        "betweenness_cutoff4": 0.3549,
+        "harmonic_closeness_cutoff4": 0.3529,
+        "total_BTC": 1.0
+      }
+    },
+    "k_core_shell_distribution": {
+      "1": {
+        "Illicit": 3702,
+        "Licit": 27220,
+        "Unknown": 104961
+      },
+      "2": {
+        "Illicit": 836,
+        "Licit": 13315,
+        "Unknown": 49435
+      },
+      "3": {
+        "Illicit": 7,
+        "Licit": 961,
+        "Unknown": 1435
+      },
+      "4": {
+        "Illicit": 0,
+        "Licit": 333,
+        "Unknown": 627
+      },
+      "5": {
+        "Illicit": 0,
+        "Licit": 149,
+        "Unknown": 227
+      },
+      "6": {
+        "Illicit": 0,
+        "Licit": 5,
+        "Unknown": 98
+      },
+      "7": {
+        "Illicit": 0,
+        "Licit": 35,
+        "Unknown": 97
+      },
+      "8": {
+        "Illicit": 0,
+        "Licit": 0,
+        "Unknown": 163
+      },
+      "9": {
+        "Illicit": 0,
+        "Licit": 1,
+        "Unknown": 162
+      }
+    },
+    "top_10_illicit_bridge_transactions": [
+      {
+        "node_id": "tx_97011545",
+        "time_step": 40,
+        "total_BTC": 0.0483410581946373,
+        "in_degree": 5.0,
+        "out_degree": 2.0,
+        "betweenness_cutoff4": 131.5,
+        "pagerank_btc_weighted": 1.5431771316798404e-05,
+        "k_core": 2.0
+      },
+      {
+        "node_id": "tx_97731146",
+        "time_step": 40,
+        "total_BTC": 1.7571994066238403,
+        "in_degree": 4.0,
+        "out_degree": 1.0,
+        "betweenness_cutoff4": 84.0,
+        "pagerank_btc_weighted": 2.5487153834546916e-05,
+        "k_core": 2.0
+      },
+      {
+        "node_id": "tx_84460750",
+        "time_step": 26,
+        "total_BTC": 3.295410633087158,
+        "in_degree": 68.0,
+        "out_degree": 1.0,
+        "betweenness_cutoff4": 68.0,
+        "pagerank_btc_weighted": 8.052090561250225e-05,
+        "k_core": 2.0
+      },
+      {
+        "node_id": "tx_210635499",
+        "time_step": 20,
+        "total_BTC": 0.29240643978118896,
+        "in_degree": 1.0,
+        "out_degree": 1.0,
+        "betweenness_cutoff4": 50.0,
+        "pagerank_btc_weighted": 5.672794031852391e-06,
+        "k_core": 1.0
+      },
+      {
+        "node_id": "tx_72745983",
+        "time_step": 42,
+        "total_BTC": 0.10907138884067535,
+        "in_degree": 3.0,
+        "out_degree": 2.0,
+        "betweenness_cutoff4": 45.0,
+        "pagerank_btc_weighted": 2.854001104424242e-05,
+        "k_core": 2.0
+      },
+      {
+        "node_id": "tx_209952974",
+        "time_step": 20,
+        "total_BTC": 0.041480399668216705,
+        "in_degree": 6.0,
+        "out_degree": 1.0,
+        "betweenness_cutoff4": 40.0,
+        "pagerank_btc_weighted": 2.5031136829056777e-05,
+        "k_core": 2.0
+      },
+      {
+        "node_id": "tx_190432998",
+        "time_step": 8,
+        "total_BTC": 0.4451809227466583,
+        "in_degree": 1.0,
+        "out_degree": 1.0,
+        "betweenness_cutoff4": 40.0,
+        "pagerank_btc_weighted": 1.2257690286787692e-05,
+        "k_core": 1.0
+      },
+      {
+        "node_id": "tx_94340906",
+        "time_step": 43,
+        "total_BTC": 0.024073010310530663,
+        "in_degree": 2.0,
+        "out_degree": 2.0,
+        "betweenness_cutoff4": 38.0,
+        "pagerank_btc_weighted": 1.1837385500257369e-05,
+        "k_core": 2.0
+      },
+      {
+        "node_id": "tx_71988450",
+        "time_step": 42,
+        "total_BTC": 0.024211009964346886,
+        "in_degree": 1.0,
+        "out_degree": 1.0,
+        "betweenness_cutoff4": 38.0,
+        "pagerank_btc_weighted": 4.7024423110997304e-06,
+        "k_core": 2.0
+      },
+      {
+        "node_id": "tx_179039772",
+        "time_step": 9,
+        "total_BTC": 0.08379100263118744,
+        "in_degree": 1.0,
+        "out_degree": 1.0,
+        "betweenness_cutoff4": 38.0,
+        "pagerank_btc_weighted": 9.860177669906989e-06,
+        "k_core": 2.0
+      }
+    ]
+  },
+  "wallet_actor_graph": {
+    "runtime_sec": 10.088,
+    "max_k_core_degeneracy": 101,
+    "metric_comparisons": {
+      "in_degree": {
+        "by_class": {
+          "Illicit": {
+            "mean": 2.397308,
+            "median": 1.0,
+            "p90": 4.0,
+            "p99": 17.0,
+            "max": 1996.0
+          },
+          "Licit": {
+            "mean": 5.491222,
+            "median": 1.0,
+            "p90": 10.0,
+            "p99": 99.0,
+            "max": 11214.0
+          },
+          "Unknown": {
+            "mean": 2.459458,
+            "median": 1.0,
+            "p90": 4.0,
+            "p99": 25.0,
+            "max": 5019.0
+          }
+        },
+        "mann_whitney_illicit_vs_licit": {
+          "u_statistic": 1717521017.0,
+          "p_value": 1.6541e-17,
+          "rank_biserial_effect": 0.041
+        }
+      },
+      "out_degree": {
+        "by_class": {
+          "Illicit": {
+            "mean": 1.232371,
+            "median": 1.0,
+            "p90": 2.0,
+            "p99": 4.0,
+            "max": 399.0
+          },
+          "Licit": {
+            "mean": 5.095425,
+            "median": 0.0,
+            "p90": 3.0,
+            "p99": 55.0,
+            "max": 22995.0
+          },
+          "Unknown": {
+            "mean": 2.667495,
+            "median": 0.0,
+            "p90": 2.0,
+            "p99": 32.0,
+            "max": 8853.0
+          }
+        },
+        "mann_whitney_illicit_vs_licit": {
+          "u_statistic": 2130136641.5,
+          "p_value": 0.0,
+          "rank_biserial_effect": -0.1893
+        }
+      },
+      "pagerank_weighted": {
+        "by_class": {
+          "Illicit": {
+            "mean": 2e-06,
+            "median": 1e-06,
+            "p90": 2e-06,
+            "p99": 9e-06,
+            "max": 0.001577
+          },
+          "Licit": {
+            "mean": 1e-06,
+            "median": 1e-06,
+            "p90": 2e-06,
+            "p99": 8e-06,
+            "max": 0.003829
+          },
+          "Unknown": {
+            "mean": 1e-06,
+            "median": 1e-06,
+            "p90": 2e-06,
+            "p99": 5e-06,
+            "max": 0.002032
+          }
+        },
+        "mann_whitney_illicit_vs_licit": {
+          "u_statistic": 2276040338.0,
+          "p_value": 0.0,
+          "rank_biserial_effect": -0.2708
+        }
+      },
+      "k_core": {
+        "by_class": {
+          "Illicit": {
+            "mean": 2.20286,
+            "median": 2.0,
+            "p90": 4.0,
+            "p99": 9.0,
+            "max": 35.0
+          },
+          "Licit": {
+            "mean": 5.935246,
+            "median": 2.0,
+            "p90": 13.0,
+            "p99": 52.0,
+            "max": 101.0
+          },
+          "Unknown": {
+            "mean": 3.034913,
+            "median": 2.0,
+            "p90": 5.0,
+            "p99": 28.0,
+            "max": 101.0
+          }
+        },
+        "mann_whitney_illicit_vs_licit": {
+          "u_statistic": 1465418563.0,
+          "p_value": 0.0,
+          "rank_biserial_effect": 0.1818
+        }
+      }
+    },
+    "top_10_illicit_wallet_actors": [
+      {
+        "address": "1FvtWwP3ePJDeR6K7ZePGujUuusUTds8Vy",
+        "btc_transacted_total": 25.370847702026367,
+        "total_txs": 16.0,
+        "in_degree": 1996.0,
+        "out_degree": 2.0,
+        "k_core": 10.0,
+        "pagerank_weighted": 0.0015773259801790118
+      },
+      {
+        "address": "3JUgPFWr3kMLrm1cauMcgcEMm6RZtLWnnM",
+        "btc_transacted_total": 6.3068928718566895,
+        "total_txs": 1.0,
+        "in_degree": 500.0,
+        "out_degree": 0.0,
+        "k_core": 6.0,
+        "pagerank_weighted": 0.0003342929994687438
+      },
+      {
+        "address": "3D1gN3jhtppKxzDFJNd9LuzFzpj9Gue8cY",
+        "btc_transacted_total": 4.715920448303223,
+        "total_txs": 1.0,
+        "in_degree": 461.0,
+        "out_degree": 0.0,
+        "k_core": 11.0,
+        "pagerank_weighted": 0.0003316314541734755
+      },
+      {
+        "address": "39nz1urm6Vbkhzdu6FYedBys1Wzc3JFWbE",
+        "btc_transacted_total": 2.054115056991577,
+        "total_txs": 1.0,
+        "in_degree": 497.0,
+        "out_degree": 0.0,
+        "k_core": 7.0,
+        "pagerank_weighted": 0.0003124709182884544
+      },
+      {
+        "address": "38ussYSBjiwc6or1C2Ge6ywfMvAu1Luzpw",
+        "btc_transacted_total": 2.1649057865142822,
+        "total_txs": 1.0,
+        "in_degree": 306.0,
+        "out_degree": 0.0,
+        "k_core": 8.0,
+        "pagerank_weighted": 0.0002918094687629491
+      },
+      {
+        "address": "3KNhjViXZm1pdc6nrUpyWTBThbYMUkpDbR",
+        "btc_transacted_total": 4.518202781677246,
+        "total_txs": 1.0,
+        "in_degree": 333.0,
+        "out_degree": 0.0,
+        "k_core": 8.0,
+        "pagerank_weighted": 0.00026250036899000406
+      },
+      {
+        "address": "3L3dBQg9V9gbzYQVuZNYxhpx41j1BZX13w",
+        "btc_transacted_total": 1.2756651639938354,
+        "total_txs": 1.0,
+        "in_degree": 298.0,
+        "out_degree": 0.0,
+        "k_core": 5.0,
+        "pagerank_weighted": 0.00024045353347901255
+      },
+      {
+        "address": "3PHYpooPiHAjW1KCJkYUseeAKNLkYsLUZv",
+        "btc_transacted_total": 5.205132961273193,
+        "total_txs": 1.0,
+        "in_degree": 293.0,
+        "out_degree": 0.0,
+        "k_core": 9.0,
+        "pagerank_weighted": 0.0002330780407646671
+      },
+      {
+        "address": "3MnQyozUuWa9MseywsiYVHW9kj9eoE9AMT",
+        "btc_transacted_total": 6.590821266174316,
+        "total_txs": 2.0,
+        "in_degree": 318.0,
+        "out_degree": 2.0,
+        "k_core": 6.0,
+        "pagerank_weighted": 0.0002175420377170667
+      },
+      {
+        "address": "397RUbx4FmrAgAZgfTvk92bZShDmwihGzZ",
+        "btc_transacted_total": 2.353961706161499,
+        "total_txs": 1.0,
+        "in_degree": 247.0,
+        "out_degree": 0.0,
+        "k_core": 6.0,
+        "pagerank_weighted": 0.00020396053150761873
+      }
+    ]
+  },
+  "total_centrality_sec": 13.229
+}

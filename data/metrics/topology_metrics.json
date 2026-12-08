@@ -1,0 +1,205 @@
+{
+  "layers": {
+    "transaction_graph": {
+      "layer_name": "Transaction_Flow_Graph",
+      "num_nodes": 203769,
+      "num_edges": 234355,
+      "self_loops": 0,
+      "isolated_nodes": 0,
+      "density": 5.644171e-06,
+      "reciprocity": 0.0,
+      "degree_assortativity": -0.05709,
+      "degree_summary": {
+        "mean_in_out": 1.1501,
+        "mean_total": 2.3002,
+        "median_total": 2.0,
+        "p90_total": 3.0,
+        "p99_total": 13.0,
+        "max_in_degree": 284,
+        "max_out_degree": 472,
+        "max_total_degree": 473
+      },
+      "power_law_in_degree": {
+        "alpha": 2.3026,
+        "std_err": 0.0093,
+        "k_min": 2,
+        "tail_n": 19588
+      },
+      "power_law_out_degree": {
+        "alpha": 3.3976,
+        "std_err": 0.0115,
+        "k_min": 2,
+        "tail_n": 43170
+      },
+      "power_law_total_degree": {
+        "alpha": 2.9967,
+        "std_err": 0.0055,
+        "k_min": 2,
+        "tail_n": 133428
+      },
+      "connected_components": {
+        "num_wcc": 49,
+        "giant_wcc_size": 7880,
+        "giant_wcc_fraction": 0.03867,
+        "median_wcc_size": 4291.0,
+        "num_scc": 203769,
+        "giant_scc_size": 1,
+        "non_trivial_scc_count": 0
+      },
+      "clustering_and_triangles": {
+        "global_transitivity": 0.01169,
+        "avg_local_clustering": 0.01376,
+        "triangle_count": 8623
+      },
+      "distance_metrics": {
+        "giant_wcc_sampled_avg_path": 10.8781,
+        "giant_wcc_effective_p90_diameter": 17.0,
+        "giant_wcc_lower_bound_diameter": 60
+      },
+      "label_homophily": {
+        "known_labeled_edges": 36624,
+        "edge_homophily": 0.9537,
+        "illicit_to_illicit": 998,
+        "illicit_to_licit": 915,
+        "licit_to_illicit": 781,
+        "licit_to_licit": 33930,
+        "illicit_out_homophily": 0.5217
+      },
+      "analysis_time_sec": 0.906
+    },
+    "wallet_graph": {
+      "layer_name": "Wallet_Actor_Graph",
+      "num_nodes": 822942,
+      "num_edges": 2784344,
+      "self_loops": 8707,
+      "isolated_nodes": 0,
+      "density": 4.111355e-06,
+      "reciprocity": 0.00228,
+      "degree_assortativity": -0.04598,
+      "degree_summary": {
+        "mean_in_out": 3.3834,
+        "mean_total": 6.7668,
+        "median_total": 2.0,
+        "p90_total": 11.0,
+        "p99_total": 72.0,
+        "max_in_degree": 11214,
+        "max_out_degree": 22995,
+        "max_total_degree": 22996
+      },
+      "power_law_in_degree": {
+        "alpha": 1.8397,
+        "std_err": 0.0017,
+        "k_min": 2,
+        "tail_n": 246399
+      },
+      "power_law_out_degree": {
+        "alpha": 2.4099,
+        "std_err": 0.0025,
+        "k_min": 2,
+        "tail_n": 322994
+      },
+      "power_law_total_degree": {
+        "alpha": 1.9502,
+        "std_err": 0.0013,
+        "k_min": 2,
+        "tail_n": 534443
+      },
+      "connected_components": {
+        "num_wcc": 2,
+        "giant_wcc_size": 822935,
+        "giant_wcc_fraction": 0.99999,
+        "median_wcc_size": 411471.0,
+        "num_scc": 804562,
+        "giant_scc_size": 17773,
+        "non_trivial_scc_count": 79
+      },
+      "clustering_and_triangles": {
+        "global_transitivity": 0.00135,
+        "avg_local_clustering": 0.0268,
+        "triangle_count": 525626
+      },
+      "distance_metrics": {
+        "giant_wcc_sampled_avg_path": 8.3478,
+        "giant_wcc_effective_p90_diameter": 12.0,
+        "giant_wcc_lower_bound_diameter": 84
+      },
+      "label_homophily": {
+        "known_labeled_edges": 1091809,
+        "edge_homophily": 0.9913,
+        "illicit_to_illicit": 15452,
+        "illicit_to_licit": 1274,
+        "licit_to_illicit": 8252,
+        "licit_to_licit": 1066831,
+        "illicit_out_homophily": 0.9238
+      },
+      "analysis_time_sec": 20.213
+    },
+    "heterogeneous_graph": {
+      "layer_name": "Unified_Heterogeneous_Multigraph",
+      "num_nodes": 1026711,
+      "num_edges": 4332940,
+      "self_loops": 8707,
+      "isolated_nodes": 0,
+      "density": 4.110424e-06,
+      "reciprocity": 0.02273,
+      "degree_assortativity": -0.04152,
+      "degree_summary": {
+        "mean_in_out": 4.2202,
+        "mean_total": 8.4404,
+        "median_total": 4.0,
+        "p90_total": 13.0,
+        "p99_total": 74.0,
+        "max_in_degree": 11422,
+        "max_out_degree": 23001,
+        "max_total_degree": 23008
+      },
+      "power_law_in_degree": {
+        "alpha": 2.3861,
+        "std_err": 0.0015,
+        "k_min": 2,
+        "tail_n": 804385
+      },
+      "power_law_out_degree": {
+        "alpha": 2.1371,
+        "std_err": 0.0015,
+        "k_min": 2,
+        "tail_n": 593486
+      },
+      "power_law_total_degree": {
+        "alpha": 1.9139,
+        "std_err": 0.0009,
+        "k_min": 2,
+        "tail_n": 1025937
+      },
+      "connected_components": {
+        "num_wcc": 1,
+        "giant_wcc_size": 1026711,
+        "giant_wcc_fraction": 1.0,
+        "median_wcc_size": 1026711.0,
+        "num_scc": 947488,
+        "giant_scc_size": 44842,
+        "non_trivial_scc_count": 7952
+      },
+      "clustering_and_triangles": {
+        "global_transitivity": 0.00716,
+        "avg_local_clustering": 0.57918,
+        "triangle_count": 3639181
+      },
+      "distance_metrics": {
+        "giant_wcc_sampled_avg_path": 8.0873,
+        "giant_wcc_effective_p90_diameter": 12.0,
+        "giant_wcc_lower_bound_diameter": 83
+      },
+      "label_homophily": {
+        "known_labeled_edges": 1482652,
+        "edge_homophily": 0.9902,
+        "illicit_to_illicit": 35096,
+        "illicit_to_licit": 2825,
+        "licit_to_illicit": 11664,
+        "licit_to_licit": 1433067,
+        "illicit_out_homophily": 0.9255
+      },
+      "analysis_time_sec": 30.819
+    }
+  }
+}

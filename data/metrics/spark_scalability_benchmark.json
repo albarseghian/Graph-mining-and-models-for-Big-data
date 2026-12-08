@@ -1,0 +1,127 @@
+{
+  "data_volume_scaling": [
+    {
+      "dataset_fraction": 0.25,
+      "max_time_step": 13,
+      "num_vertices": 337199,
+      "num_edges": 1344529,
+      "build_sec": 5.939,
+      "degree_agg_sec": 2.242,
+      "pagerank_6iter_sec": 11.747,
+      "motif_2hop_sec": 1.831,
+      "total_workload_sec": 21.76,
+      "throughput_edges_per_sec": 114457.6,
+      "memory_rss_mb": 2906.3
+    },
+    {
+      "dataset_fraction": 0.5,
+      "max_time_step": 25,
+      "num_vertices": 546870,
+      "num_edges": 2240883,
+      "build_sec": 5.113,
+      "degree_agg_sec": 0.799,
+      "pagerank_6iter_sec": 8.488,
+      "motif_2hop_sec": 1.098,
+      "total_workload_sec": 15.498,
+      "throughput_edges_per_sec": 264014.3,
+      "memory_rss_mb": 4593.92
+    },
+    {
+      "dataset_fraction": 0.75,
+      "max_time_step": 37,
+      "num_vertices": 747411,
+      "num_edges": 3051410,
+      "build_sec": 5.94,
+      "degree_agg_sec": 0.937,
+      "pagerank_6iter_sec": 10.991,
+      "motif_2hop_sec": 3.812,
+      "total_workload_sec": 21.679,
+      "throughput_edges_per_sec": 277626.9,
+      "memory_rss_mb": 7948.74
+    },
+    {
+      "dataset_fraction": 1.0,
+      "max_time_step": 49,
+      "num_vertices": 1026711,
+      "num_edges": 4332940,
+      "build_sec": 6.755,
+      "degree_agg_sec": 1.341,
+      "pagerank_6iter_sec": 15.468,
+      "motif_2hop_sec": 3.917,
+      "total_workload_sec": 27.481,
+      "throughput_edges_per_sec": 280124.4,
+      "memory_rss_mb": 11981.66
+    }
+  ],
+  "strong_core_scaling": [
+    {
+      "worker_cores": 1,
+      "shuffle_partitions": 8,
+      "num_vertices": 1026711,
+      "num_edges": 4332940,
+      "degree_plus_pagerank_sec": 39.565,
+      "speedup": 1.0,
+      "parallel_efficiency": 1.0,
+      "memory_rss_mb": 9521.05
+    },
+    {
+      "worker_cores": 2,
+      "shuffle_partitions": 8,
+      "num_vertices": 1026711,
+      "num_edges": 4332940,
+      "degree_plus_pagerank_sec": 21.689,
+      "speedup": 1.824,
+      "parallel_efficiency": 0.912,
+      "memory_rss_mb": 7420.77
+    },
+    {
+      "worker_cores": 4,
+      "shuffle_partitions": 16,
+      "num_vertices": 1026711,
+      "num_edges": 4332940,
+      "degree_plus_pagerank_sec": 15.629,
+      "speedup": 2.531,
+      "parallel_efficiency": 0.633,
+      "memory_rss_mb": 7205.17
+    },
+    {
+      "worker_cores": 8,
+      "shuffle_partitions": 32,
+      "num_vertices": 1026711,
+      "num_edges": 4332940,
+      "degree_plus_pagerank_sec": 16.053,
+      "speedup": 2.465,
+      "parallel_efficiency": 0.308,
+      "memory_rss_mb": 8314.19
+    }
+  ],
+  "single_node_vs_distributed": [
+    {
+      "engine": "NetworkX (Pure Python, Single-Thread)",
+      "graph_scope": "Transaction Graph (203.8K V)",
+      "pagerank_workload_sec": 1.929,
+      "scalability_notes": "High Python dict-of-dict object overhead (~3-5 GB RAM per million edges); strictly single-node."
+    },
+    {
+      "engine": "NetworkX (Pure Python, Single-Thread)",
+      "graph_scope": "Full Heterogeneous Graph (1.03M V, ~4.0M E)",
+      "pagerank_workload_sec": 24.596,
+      "peak_rss_mb": 10844.2,
+      "scalability_notes": "Near single-node RAM limits for multi-million-edge attributed graphs; cannot partition horizontally."
+    },
+    {
+      "engine": "igraph (Single-Node C Core)",
+      "graph_scope": "Full Heterogeneous Graph (1.03M V, ~4.0M E)",
+      "pagerank_workload_sec": 8.716,
+      "peak_rss_mb": 9839.47,
+      "scalability_notes": "Fastest in-memory CSR array execution when graph fits on one machine, but bounded by single-host RAM."
+    },
+    {
+      "engine": "Apache Spark + GraphFrames (local[8], 32 Partitions)",
+      "graph_scope": "Full Heterogeneous Graph (1.03M V, ~4.0M E)",
+      "pagerank_workload_sec": 16.053,
+      "peak_rss_mb": 8314.19,
+      "scalability_notes": "Higher JVM/shuffle startup cost on 1 host, but scales horizontally to 100M-1B+ edges across executors with fault-tolerant Parquet/RDD partitioning."
+    }
+  ]
+}
